@@ -1,0 +1,8 @@
+{
+  "name": "Lorelei Jugnet Voice Assistant",
+  "description": "An interactive digital voice assistant representing Lorelei Jugnet in English and French, discussing her professional experiences in paid marketing.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
